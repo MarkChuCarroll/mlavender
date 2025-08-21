@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: LGPL-3.0-only
+
+convert:
+  #!/usr/bin/julia
+  import Pkg; Pkg.activate(".")
+  import HexToCterm; HexToCterm.convert()
+
+update-packages:
+  #!/usr/bin/julia
+  import Pkg; Pkg.activate(".")
+  Pkg.Registry.update(); Pkg.update()
