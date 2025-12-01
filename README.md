@@ -70,17 +70,17 @@ _Julia is **not** a runtime dependency._
 
 ```vim
 " Vimscript
-colorscheme lavender
+colorscheme mlavender
 ```
 
 ```lua
 -- Lua
-vim.cmd "colorscheme lavender"
+vim.cmd "colorscheme mlavender"
 ```
 
 ## Configuration
 
-**WARNING**: Do not call `require("lavender").setup()` — it does not exist, and is not used to configure this
+**WARNING**: Do not call `require("mlavender").setup()` — it does not exist, and is not used to configure this
 plugin[^setup].
 
 Add `vim.g.lavender` to `init.lua` or wherever else global variables may be set in lua[^vimscript], _e.g._ lazy.nvim's
